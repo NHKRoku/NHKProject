@@ -1,0 +1,47 @@
+{
+  "channels": [
+    "JOAA",
+    "JOAE",
+    "JOAN",
+    "JOAL",
+    "JOAT",
+    "JOAS"
+  ],
+  "programs": [
+    {
+      "channel": "JOAS",
+      "start": 1797573600,
+      "stop": 1797584400,
+      "title": "AIC 2026 FPT Polytechnic VS ONE Team",
+      "desc": ""
+    },
+    {
+      "channel": "JOAS",
+      "start": 1797584400,
+      "stop": 1797597000,
+      "title": "AIC 2026 Buriram United Esports VS Full Sense",
+      "desc": ""
+    },
+    {
+      "channel": "JOAS",
+      "start": 1797597000,
+      "stop": 1797605940,
+      "title": "TBD",
+      "desc": ""
+    },
+    {
+      "channel": "JOAN",
+      "start": 1797606000,
+      "stop": 1797607500,
+      "title": "アニメ 映像研には手を出すな! 第終話 • 芝浜UFO大戦！",
+      "desc": ""
+    },
+    {
+      "channel": "JOAE",
+      "start": 1797607500,
+      "stop": 1797613200,
+      "title": "お化け話の時間",
+      "desc": ""
+    }
+  ]
+}
